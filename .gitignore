@@ -1,0 +1,10 @@
+# Proteus specific ignores
+*.workspace
+*.pwi
+*.DBK
+Backup\ of\ *.pdsprj
+Last\ Loaded\ *.pdsprj
+
+# OS generated files
+.DS_Store
+Thumbs.db
